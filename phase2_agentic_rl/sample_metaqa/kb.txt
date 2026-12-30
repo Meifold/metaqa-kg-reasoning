@@ -1,0 +1,11 @@
+K-9|directed_by|Rod Daniel
+Home Alone 4|directed_by|Rod Daniel
+Teen Wolf|directed_by|Rod Daniel
+Beethoven's 2nd|directed_by|Rod Daniel
+K-9|starred_actors|Jim Belushi
+K-9|has_genre|Comedy
+Around the World in 80 Days|starred_actors|Jackie Chan
+Around the World in 80 Days|starred_actors|Cécile de France
+Rush Hour|starred_actors|Jackie Chan
+Shanghai Noon|starred_actors|Jackie Chan
+High Tension|starred_actors|Cécile de France

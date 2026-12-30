@@ -1,0 +1,2 @@
+which films share the same director of [K-9]?	Home Alone 4|Teen Wolf|Beethoven's 2nd
+which films share the same actor of [Around the World in 80 Days]?	Rush Hour|Shanghai Noon|High Tension
