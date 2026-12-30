@@ -1,0 +1,120 @@
+{
+  "qwen2.5_1.5b_rtx3080ti": {
+    "base_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.128616,
+      "exact_match": 0.033333,
+      "avg_support_recall": 0.202663,
+      "avg_generated_tokens": 145.63,
+      "avg_turns": 2.48
+    },
+    "zeroshot_grpo_noground_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.054198,
+      "exact_match": 0.0,
+      "avg_support_recall": 0.0,
+      "avg_generated_tokens": 74.17,
+      "avg_turns": 2.0,
+      "note": "Demonstrates Format-Reward Hacking & retrieval collapse under unconditional format bonus"
+    },
+    "sft_2ep_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.544702,
+      "exact_match": 0.45,
+      "avg_support_recall": 0.727954,
+      "avg_generated_tokens": 131.07,
+      "avg_turns": 3.0,
+      "vanilla_grpo_effective_update_rate": "5.9% (6/101 steps, 94.1% skipped due to zero variance)"
+    },
+    "sft_1ep_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.609642,
+      "exact_match": 0.5,
+      "avg_support_recall": 0.727954,
+      "avg_generated_tokens": 134.37,
+      "avg_turns": 3.0
+    },
+    "dapo_grpo_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.734906,
+      "exact_match": 0.533333,
+      "avg_support_recall": 0.731079,
+      "avg_generated_tokens": 144.23,
+      "avg_turns": 3.0,
+      "effective_update_rate": "93.3% (56/60 steps, avg_tries=2.07)"
+    },
+    "dapo_budget_eval_256": {
+      "token_budget": 256,
+      "n_examples": 60,
+      "mean_f1": 0.734906,
+      "exact_match": 0.533333,
+      "avg_support_recall": 0.731079,
+      "avg_generated_tokens": 143.75,
+      "avg_turns": 3.0,
+      "effective_update_rate": "100.0% (60/60 steps, avg_tries=1.82)"
+    },
+    "dapo_budget_eval_512": {
+      "token_budget": 512,
+      "n_examples": 60,
+      "mean_f1": 0.734591,
+      "exact_match": 0.516667,
+      "avg_support_recall": 0.731079,
+      "avg_generated_tokens": 143.95,
+      "avg_turns": 3.0
+    },
+    "dapo_budget_eval_1024": {
+      "token_budget": 1024,
+      "n_examples": 60,
+      "mean_f1": 0.734591,
+      "exact_match": 0.516667,
+      "avg_support_recall": 0.731079,
+      "avg_generated_tokens": 143.95,
+      "avg_turns": 3.0
+    }
+  },
+  "qwen2.5_3b_rtx5090": {
+    "base_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.0,
+      "exact_match": 0.0,
+      "avg_support_recall": 0.016667,
+      "avg_generated_tokens": 93.65,
+      "avg_turns": 2.87
+    },
+    "sft_1ep_eval": {
+      "n_examples": 60,
+      "mean_f1": 0.5993,
+      "exact_match": 0.516667,
+      "avg_support_recall": 0.744621,
+      "avg_generated_tokens": 129.15,
+      "avg_turns": 3.0
+    },
+    "dapo_grpo_eval_turns3": {
+      "max_turns": 3,
+      "n_examples": 60,
+      "mean_f1": 0.616667,
+      "exact_match": 0.616667,
+      "avg_support_recall": 0.747746,
+      "avg_generated_tokens": 130.82,
+      "avg_turns": 3.0,
+      "effective_update_rate": "63.3% (38/60 steps, avg_tries=4.03)"
+    },
+    "dapo_grpo_eval_turns5_test_time_scaling": {
+      "max_turns": 5,
+      "n_examples": 60,
+      "mean_f1": 0.796749,
+      "exact_match": 0.65,
+      "avg_support_recall": 0.864999,
+      "avg_generated_tokens": 172.42,
+      "avg_turns": 3.37
+    },
+    "dapo_grpo_eval_ood_mixed_2hop": {
+      "max_turns": 4,
+      "n_examples": 60,
+      "mean_f1": 0.250431,
+      "exact_match": 0.2,
+      "avg_generated_tokens": 134.48,
+      "avg_turns": 3.73
+    }
+  }
+}
